@@ -42,8 +42,6 @@ The walkthrough happens inside the flat, and the phone is the only device the bu
 
 Punchwalk serves construction inspectors and already sends uncertain items for human review. SnagSpeak gives that decision to the home buyer. It pairs Hindi and English narration with a dated handover PDF so the buyer and builder can refer to the same record if they disagree about what was reported. [Punchwalk project](https://events.cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4672)
 
-Punchwalk inspired the video-linked snag list, and BasementReady inspired the phone-first walkthrough. All SnagSpeak code will be written by our team. [BasementReady project](https://github.com/Dbar2/basement-ready)
-
 ## 7. Feasibility
 
 Three people will work on one room over five days (Dec 16–20). We plan one Android demo with voice note capture, Hindi and English transcription through an existing service, and PDF export. A tap marks the start of each note so the prototype can link a frame and timestamp without having to infer exactly when the defect was shown. During review, the buyer can fill in the trade and fix if the prototype has no reliable suggestion.
